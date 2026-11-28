@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 50" width="500" height="50">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&amp;display=swap');
+      .typing-text {
+        font-family: 'Fira Code', 'Courier New', monospace;
+        font-size: 20px;
+        font-weight: 600;
+        fill: #64ffda;
+      }
+      .prefix {
+        font-family: 'Fira Code', 'Courier New', monospace;
+        font-size: 20px;
+        font-weight: 400;
+        fill: #8892b0;
+      }
+      .cursor {
+        fill: #64ffda;
+      }
+    </style>
+  </defs>
+
+  <!-- Background transparent -->
+  <rect width="500" height="50" fill="none"/>
+
+  <!-- Prefix -->
+  <text x="10" y="34" class="prefix">$ role = </text>
+
+  <!-- Text 1: Data Analyst -->
+  <text x="118" y="34" class="typing-text" opacity="0">
+    "Data Analyst"
+    <animate attributeName="opacity" values="0;1;1;1;0" dur="12s" begin="0s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Text 2: Python Developer -->
+  <text x="118" y="34" class="typing-text" opacity="0">
+    "Python Developer"
+    <animate attributeName="opacity" values="0;0;0;1;1;1;0" dur="12s" begin="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Text 3: ML Engineer -->
+  <text x="118" y="34" class="typing-text" opacity="0">
+    "ML Engineer"
+    <animate attributeName="opacity" values="0;0;0;0;0;1;1;0" dur="12s" begin="8s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Blinking cursor -->
+  <rect x="460" y="16" width="2.5" height="22" rx="1" class="cursor">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
