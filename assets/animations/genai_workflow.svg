@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 110" width="860" height="110">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0a192f"/>
+      <stop offset="100%" style="stop-color:#112240"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a78bfa"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <marker id="arr2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#a78bfa" opacity="0.9"/>
+    </marker>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="860" height="110" fill="url(#bg2)" rx="10"/>
+  <text x="430" y="18" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#8892b0" letter-spacing="2.5">GENERATIVE AI WORKFLOW</text>
+
+  <!-- Stage 1: User Input -->
+  <g transform="translate(22,28)">
+    <rect width="108" height="58" rx="8" fill="#112240" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="54" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#a78bfa">👤</text>
+    <text x="54" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#ccd6f6">User Input</text>
+    <text x="54" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">Query / Resume</text>
+  </g>
+  <line x1="134" y1="57" x2="162" y2="57" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arr2)">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" begin="0s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Stage 2: Prompt Engineering -->
+  <g transform="translate(166,28)">
+    <rect width="108" height="58" rx="8" fill="#112240" stroke="#64ffda" stroke-width="1.5"/>
+    <text x="54" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#64ffda">📝</text>
+    <text x="54" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#ccd6f6">Prompt Build</text>
+    <text x="54" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">Context Inject</text>
+  </g>
+  <line x1="278" y1="57" x2="306" y2="57" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arr2)">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" begin="1.2s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Stage 3: Gemini Model -->
+  <g transform="translate(310,28)">
+    <rect width="108" height="58" rx="8" fill="#1a0d2e" stroke="#a78bfa" stroke-width="2"/>
+    <text x="54" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#a78bfa" filter="url(#glow2)">✨</text>
+    <text x="54" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#a78bfa" filter="url(#glow2)">Gemini 2.5</text>
+    <text x="54" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">Flash Model</text>
+    <!-- Pulsing ring on model -->
+    <rect x="-4" y="-4" width="116" height="66" rx="10" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.3">
+      <animate attributeName="opacity" values="0;0.5;0" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-width" values="1;3;1" dur="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <line x1="422" y1="57" x2="450" y2="57" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arr2)">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" begin="2.4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Stage 4: Structured Output -->
+  <g transform="translate(454,28)">
+    <rect width="108" height="58" rx="8" fill="#112240" stroke="#64ffda" stroke-width="1.5"/>
+    <text x="54" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#64ffda">📋</text>
+    <text x="54" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#ccd6f6">Structured Out</text>
+    <text x="54" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">JSON Schema</text>
+  </g>
+  <line x1="566" y1="57" x2="594" y2="57" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arr2)">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" begin="3.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Stage 5: Post-Processing -->
+  <g transform="translate(598,28)">
+    <rect width="108" height="58" rx="8" fill="#112240" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="54" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#a78bfa">⚡</text>
+    <text x="54" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#ccd6f6">Processing</text>
+    <text x="54" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">Validation</text>
+  </g>
+  <line x1="710" y1="57" x2="738" y2="57" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arr2)">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="8s" begin="4.8s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Stage 6: App Output -->
+  <g transform="translate(742,28)">
+    <rect width="96" height="58" rx="8" fill="#0d2137" stroke="#64ffda" stroke-width="2"/>
+    <text x="48" y="22" text-anchor="middle" font-size="20" font-family="monospace" fill="#64ffda" filter="url(#glow2)">🎯</text>
+    <text x="48" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#64ffda" filter="url(#glow2)">App Output</text>
+    <text x="48" y="50" text-anchor="middle" font-family="monospace" font-size="8" fill="#8892b0">UI Response</text>
+  </g>
+
+  <!-- Animated moving dot -->
+  <circle r="4" fill="#a78bfa" opacity="0" filter="url(#glow2)">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M76,57 L134,57 L220,57 L278,57 L364,57 L422,57 L508,57 L566,57 L652,57 L710,57 L790,57"/>
+    <animate attributeName="opacity" values="0;1;1;1;1;1;0" dur="8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
