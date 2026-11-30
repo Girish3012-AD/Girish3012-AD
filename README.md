@@ -311,7 +311,7 @@ profile = {
 <div align="center">
 
 [![CodeChef](https://img.shields.io/badge/CodeChef-rcp__fy__24316-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/rcp_fy_24316)&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-GIRISHMAHAJAN-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/GIRISHMAHAJAN/)&nbsp;
+
 [![Devpost](https://img.shields.io/badge/Devpost-Girish3012--AD-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/Girish3012-AD)&nbsp;
 
 </div>
