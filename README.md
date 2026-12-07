@@ -32,7 +32,7 @@ profile = {
 
 <div align="center">
 
-| Primary Direction | Secondary Interests |
+| Pelela pyar  | Per Iski Bat hi alag Hai  |
 |:---:|:---:|
 | **Data Analytics** · **Python** · **SQL** · **ML** | **GenAI** · **Full-Stack** · **Geospatial AI** · **DevOps** |
 
